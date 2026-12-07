@@ -843,7 +843,7 @@ contract SplitRiskPoolFactory is
         );
 
         // Validate that collateral ratio meets the minimum requirement for the backing token
-        if (backingTokenInfo.minCollateralRatioBp > 0 && _colleteralRatio < backingTokenInfo.minCollateralRatioBp) {
+        if (_colleteralRatio < backingTokenInfo.minCollateralRatioBp) {
             revert ErrorsLib.CollateralBelowTokenMinimum(_colleteralRatio, backingTokenInfo.minCollateralRatioBp);
         }
 
