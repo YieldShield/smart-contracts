@@ -2343,8 +2343,8 @@ contract SplitRiskPool is Initializable, ISplitRiskPool, ProtocolAccessControlUp
         // Scale that baseline down proportionally for the new token after user withdrawal.
         uint256 amountAfterFees = pos.amount - totalFees;
         uint256 baselineAfterFeesUsd = feeValueBaselineUsd[tokenId];
-        uint256 newFeeBaselineUsd =
-            amountAfterFees > 0 ? Math.mulDiv(baselineAfterFeesUsd, remaining, amountAfterFees) : 0;
+        // The checks above guarantee amountAfterFees >= withdrawAmount > 0.
+        uint256 newFeeBaselineUsd = Math.mulDiv(baselineAfterFeesUsd, remaining, amountAfterFees);
 
         // === ATOMIC SECTION START ===
 
