@@ -6,7 +6,7 @@
     }
   },
   "lib/openzeppelin-contracts": {
-    "rev": "333eff14b3ba9b93717f9f1a2c177d7235f660f6"
+    "rev": "ff3c63c8fbb2468c4c3e279ae1b77f18afc9d4bb"
   },
   "lib/openzeppelin-contracts-upgradeable": {
     "rev": "1d10aa12cce870cb37cfe5b78c741070bbd5fae1"
